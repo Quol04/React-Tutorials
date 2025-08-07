@@ -1,16 +1,22 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import Header from './components/Header.jsx'
+import TodoInput from './components/TodoInput.jsx'
+import TodoList from './components/TodoList.jsx'
+import Tabs from './components/Tabs.jsx'
+
+
 
 function App() {
-  const [count, setCount] = useState(0)
-
+  
   return (
     <>
-      
+      <Header />
+      <Tabs />
+      <TodoInput  />
+      <TodoList  />
     </>
   )
 }
+
 
 export default App
